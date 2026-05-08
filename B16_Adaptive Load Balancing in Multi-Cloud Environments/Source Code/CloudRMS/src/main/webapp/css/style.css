@@ -1,0 +1,277 @@
+/* =============================================
+   Cloud Resource Management System - style.css
+   Simple, clean, no-framework CSS
+   ============================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    font-size: 15px;
+}
+
+/* ---- NAVBAR ---- */
+.navbar {
+    background-color: #1a3c6e;
+    color: white;
+    padding: 14px 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.navbar .brand {
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: auto;
+}
+.navbar a {
+    color: #cdd9f0;
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+.navbar a:hover, .navbar a.active {
+    background-color: #2a5298;
+    color: white;
+}
+.navbar .user-info {
+    font-size: 13px;
+    color: #aac4e8;
+    margin-left: 10px;
+}
+
+/* ---- PAGE WRAPPER ---- */
+.page {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.page-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: #1a3c6e;
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 3px solid #2a5298;
+}
+
+/* ---- DASHBOARD CARDS ---- */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+.card {
+    background: white;
+    border-radius: 8px;
+    padding: 22px 28px;
+    flex: 1;
+    min-width: 180px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    border-left: 5px solid #2a5298;
+}
+.card .card-num {
+    font-size: 36px;
+    font-weight: bold;
+    color: #1a3c6e;
+}
+.card .card-label {
+    font-size: 13px;
+    color: #666;
+    margin-top: 4px;
+}
+.card.green  { border-color: #27ae60; }
+.card.orange { border-color: #e67e22; }
+.card.red    { border-color: #e74c3c; }
+.card.blue   { border-color: #2980b9; }
+
+/* ---- TABLES ---- */
+.box {
+    background: white;
+    border-radius: 8px;
+    padding: 20px 24px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+    margin-bottom: 24px;
+}
+.box h3 {
+    font-size: 16px;
+    color: #1a3c6e;
+    margin-bottom: 14px;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+table th {
+    background-color: #1a3c6e;
+    color: white;
+    padding: 10px 14px;
+    text-align: left;
+}
+table td {
+    padding: 9px 14px;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+}
+table tr:hover td {
+    background-color: #f7f9fc;
+}
+
+/* ---- PROGRESS BAR ---- */
+.progress-wrap {
+    background: #e0e0e0;
+    border-radius: 20px;
+    height: 16px;
+    width: 120px;
+    overflow: hidden;
+    display: inline-block;
+    vertical-align: middle;
+}
+.progress-fill {
+    height: 100%;
+    border-radius: 20px;
+    background-color: #27ae60;
+    transition: width 0.3s;
+}
+.progress-fill.med  { background-color: #e67e22; }
+.progress-fill.high { background-color: #e74c3c; }
+.progress-text {
+    margin-left: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    vertical-align: middle;
+}
+
+/* ---- STATUS BADGES ---- */
+.badge {
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+.badge.active,   .badge.running   { background: #d5f5e3; color: #1e8449; }
+.badge.inactive, .badge.pending   { background: #fdebd0; color: #b7770d; }
+.badge.blocked,  .badge.failed    { background: #fadbd8; color: #c0392b; }
+.badge.done,     .badge.completed { background: #d6eaf8; color: #1a5276; }
+.badge.admin { background: #d2b4de; color: #6c3483; }
+.badge.user  { background: #d6eaf8; color: #1a5276; }
+
+/* ---- BUTTONS ---- */
+.btn {
+    padding: 7px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+.btn-primary  { background: #2a5298; color: white; }
+.btn-primary:hover { background: #1a3c6e; }
+.btn-green    { background: #27ae60; color: white; }
+.btn-green:hover { background: #1e8449; }
+.btn-red      { background: #e74c3c; color: white; }
+.btn-red:hover { background: #c0392b; }
+.btn-orange   { background: #e67e22; color: white; }
+.btn-orange:hover { background: #ca6f1e; }
+.btn-sm { padding: 4px 10px; font-size: 12px; }
+
+/* ---- FORMS ---- */
+.form-box {
+    background: white;
+    border-radius: 8px;
+    padding: 28px 32px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    max-width: 520px;
+}
+.form-box h2 {
+    color: #1a3c6e;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+.form-group {
+    margin-bottom: 16px;
+}
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #444;
+    font-size: 14px;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #2a5298;
+    outline: none;
+    box-shadow: 0 0 0 2px #d0ddf7;
+}
+
+/* ---- MESSAGES ---- */
+.alert {
+    padding: 12px 18px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.alert-success { background: #d5f5e3; color: #1e8449; border-left: 4px solid #27ae60; }
+.alert-error   { background: #fadbd8; color: #c0392b; border-left: 4px solid #e74c3c; }
+.alert-info    { background: #d6eaf8; color: #1a5276; border-left: 4px solid #2980b9; }
+
+/* ---- LOGIN / REGISTER PAGE ---- */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1a3c6e 0%, #2a5298 100%);
+}
+.login-page .form-box {
+    width: 380px;
+}
+.login-page .form-box h2 {
+    text-align: center;
+}
+.login-page .logo {
+    text-align: center;
+    color: white;
+    margin-bottom: 24px;
+}
+.login-page .logo h1 { font-size: 22px; }
+.login-page .logo p  { font-size: 13px; opacity: 0.8; }
+
+/* ---- PRIORITY colors ---- */
+.prio-high   { color: #c0392b; font-weight: bold; }
+.prio-medium { color: #e67e22; font-weight: bold; }
+.prio-low    { color: #27ae60; font-weight: bold; }
+
+/* ---- MISC ---- */
+.text-center { text-align: center; }
+.text-right  { text-align: right; }
+.mt10 { margin-top: 10px; }
+.mt20 { margin-top: 20px; }
+.flex-end { display: flex; justify-content: flex-end; }
